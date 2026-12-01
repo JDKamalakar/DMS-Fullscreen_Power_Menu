@@ -952,7 +952,7 @@ PluginComponent {
                             }
                         ]
 
-                        DankIcon {
+                        DIcon {
                             visible: iconCode !== ""
                             anchors.centerIn: parent
                             name: iconCode
