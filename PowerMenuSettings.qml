@@ -7,6 +7,7 @@ import Quickshell.Io
 import qs.Modules.Plugins
 import qs.Modules.Settings.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -57,7 +58,7 @@ PluginSettings {
         spacing: Theme.spacingXS
         leftPadding: Theme.spacingM
 
-        DankIcon {
+        DIcon {
             name: iconName
             size: 16
             color: Theme.primary
@@ -121,7 +122,7 @@ PluginSettings {
                     color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                     Layout.alignment: Qt.AlignVCenter
 
-                    DankIcon {
+                    DIcon {
                         name: sliderCard.iconName
                         size: 18
                         color: Theme.primary
@@ -165,14 +166,14 @@ PluginSettings {
                     Behavior on opacity { NumberAnimation { duration: 150 } }
                     Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                    DankRipple { 
+                    DRipple { 
                         id: resetRip
                         anchors.fill: parent
                         cornerRadius: parent.radius
                         rippleColor: Theme.primary 
                     }
 
-                    DankIcon {
+                    DIcon {
                         id: resetIcon
                         name: "restart_alt"
                         size: 16
@@ -216,7 +217,7 @@ PluginSettings {
                 width: parent.width
                 spacing: Theme.spacingM
 
-                DankSlider {
+                DSlider {
                     id: slider
                     property string settingKey: sliderCard.settingKey
                     Layout.fillWidth: true
@@ -331,7 +332,7 @@ PluginSettings {
                 Layout.alignment: Qt.AlignVCenter
                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                DankIcon {
+                DIcon {
                     name: toggleCard.iconName
                     size: 18
                     color: toggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -358,7 +359,7 @@ PluginSettings {
                 }
             }
 
-            DankToggle {
+            DToggle {
                 id: toggle
                 Layout.alignment: Qt.AlignVCenter
                 Component.onCompleted: toggleCard.loadValue()
@@ -413,7 +414,7 @@ PluginSettings {
                     color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                     Layout.alignment: Qt.AlignVCenter
 
-                    DankIcon {
+                    DIcon {
                         name: cmdCard.iconName
                         size: 18
                         color: Theme.primary
@@ -440,7 +441,7 @@ PluginSettings {
                 }
             }
 
-            DankTextField {
+            DTextField {
                 id: textField
                 property string settingKey: cmdCard.settingKey
                 width: parent.width
@@ -759,7 +760,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "screen_rotation"
                                     size: 18
                                     color: Theme.primary
@@ -786,7 +787,7 @@ PluginSettings {
                             }
                         }
 
-                        DankDropdown {
+                        DDropdown {
                             id: orientationDropdown
                             width: parent.width
 
@@ -1002,7 +1003,7 @@ PluginSettings {
                             scale: openToolbarMa.pressed ? 0.94 : (isHovered ? 1.02 : 1.0)
                             Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                            DankRipple {
+                            DRipple {
                                 id: openToolbarRip
                                 anchors.fill: parent
                                 cornerRadius: parent.radius
@@ -1014,7 +1015,7 @@ PluginSettings {
                                 anchors.centerIn: parent
                                 spacing: 6
 
-                                DankIcon {
+                                DIcon {
                                     name: "open_in_new"
                                     size: 16
                                     color: Theme.primary
@@ -1143,7 +1144,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "extension"
                             size: 16
                             color: Theme.primary
@@ -1159,7 +1160,7 @@ PluginSettings {
                         }
                     }
 
-                    DankIcon {
+                    DIcon {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingM
                         anchors.verticalCenter: parent.verticalCenter
